@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SportMatch – Live Scores</title>
+<link rel="stylesheet" href="res/style.css" />
+</head>
+<body>
+
+
+<header class="navbar">
+<h1 class="logo">SportMatch</h1>
+<nav>
+<a href="admin.html">Admin</a>
+</nav>
+</header>
+
+
+<main class="container">
+    <header>
+        <h1>🏆 StudentLeague</h1>
+    </header>
+
+    <section class="stats-grid">
+        <div class="stat-card">
+            <h2 id="total-teams">0</h2>
+            <p>Équipes engagées</p>
+        </div>
+        <div class="stat-card">
+            <h2 id="total-matches">0</h2>
+            <p>Matchs en cours</p>
+        </div>
+    </section>
+
+    <section class="quick-links">
+        <a href="Match.html" class="btn">Consulter les scores</a>
+        <a href="team.html" class="btn">Voir les équipes</a>
+        <a href="statistiques.html" class="btn">Statistiques</a>
+    </section>
+
+  <section class="admin-box">
+    <h3>Gestion des Compétitions</h3>
+    <form id="add-competition-form">
+        <input type="text" id="comp-name" placeholder="Nom (ex: Botola Pro)" required>
+        <input type="text" id="comp-country" placeholder="Pays (ex: Maroc)">
+        <button type="submit">Créer la Compétition</button>
+    </form>
+    
+    <table class="ranking-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nom</th>
+                <th>Pays</th>
+            </tr>
+        </thead>
+        <tbody id="admin-comps-table"></tbody>
+    </table>
+  </section>    
+</main>
+
+
+<script src="api.js"></script>
+</body>
+</html>

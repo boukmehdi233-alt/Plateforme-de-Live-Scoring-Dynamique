@@ -1,0 +1,76 @@
+body {
+gap: 16px;
+padding: 16px;
+background: #01073b;
+}
+.navbar {
+display: flex;
+align-items: center;
+gap: 16px;
+padding: 16px;
+background: #d9dbe2;
+}
+
+.back {
+text-decoration: none;
+color: #da0d0d;
+}
+
+
+.container {
+padding: 24px;
+}
+
+
+.scoreboard {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background: #039243;
+padding: 20px;
+border-radius: 16px;
+margin-bottom: 16px;
+}
+
+
+.team {
+font-size: 18px;
+font-weight: 600;
+}
+
+
+.score {
+font-size: 32px;
+font-weight: bold;
+}
+
+
+.status {
+margin: 12px 0 24px;
+display: inline-block;
+padding: 6px 12px;
+border-radius: 8px;
+background: #088f39;
+color: #ffffff;
+font-weight: bold;
+}
+
+
+.stats, .timeline {
+background: #02641f;
+padding: 20px;
+border-radius: 16px;
+margin-bottom: 20px;
+}
+
+
+.timeline ul {
+list-style: none;
+padding: 0;
+}
+
+
+.timeline li {
+padding: 10px 0;
+border-bottom: 1px solid #d0d3d8;
+}

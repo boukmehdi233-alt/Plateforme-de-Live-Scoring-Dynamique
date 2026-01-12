@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin - Gestion SportMatch</title>
+    <link rel="stylesheet" href="res/style.css"> <style>
+        .admin-box { background: #1a1a1a; padding: 20px; border-radius: 8px; margin-bottom: 20px; border: 1px solid #333; }
+        input { padding: 10px; margin: 5px; border-radius: 4px; border: 1px solid #00ff00; background: #000; color: white; }
+        button { padding: 10px 20px; background: #00ff00; color: black; border: none; cursor: pointer; font-weight: bold; }
+        .btn-delete { background: #ff4444; color: white; margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <a href="Match.html" class="back">← Voir le site</a>
+        <h1>Administration Équipes</h1>
+    </header>
+
+    <main class="container">
+        
+        <section class="admin-box">
+            <h3>Ajouter une nouvelle équipe</h3>
+            <form id="add-team-form">
+                <input type="text" id="team-nom" placeholder="Nom (ex: Wydad AC)" required>
+                <input type="text" id="team-ville" placeholder="Ville (ex: Casablanca)" required>
+                <button type="submit">Enregistrer</button>
+            </form>
+        </section>
+
+        <section class="admin-box">
+             <h3>Organiser un nouveau Match</h3>
+             <form id="add-match-form">
+               <select id="home-team-select" required>
+                  <option value="">-- Équipe Domicile --</option>
+               </select>
+               <span> VS </span>
+               <select id="away-team-select" required>
+                  <option value="">-- Équipe Extérieur --</option>
+               </select>
+               <select id="match-competition-select" required>
+                    <option value="">-- Sélectionner la Compétition --</option>
+               </select>
+               <br><br>
+               <input type="number" id="home-score" placeholder="Score Dom." value="0">
+               <input type="number" id="away-score" placeholder="Score Ext." value="0">
+               <button type="submit">Enregistrer le Match</button>
+            </form>
+        </section>
+
+        <section class="admin-box">
+            <h3>Liste des équipes en base</h3>
+            <table class="ranking-table">
+                <thead>
+                    <tr>
+                        <th>Nom</th>
+                        <th>Ville</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-teams-table">
+                    </tbody>
+            </table>
+        </section>
+        <section class="admin-box">
+    <h3>Enregistrer une Statistique (But/Carton)</h3>
+    <form id="add-stat-form">
+        <select id="stat-match-select" required>
+            <option value="">-- Choisir le Match --</option>
+        </select>
+
+        <select id="stat-player-select" required>
+            <option value="">-- Choisir le Joueur --</option>
+        </select>
+
+        <select id="stat-type" required>
+            <option value="But">⚽ But</option>
+            <option value="Carton Jaune">🟨 Carton Jaune</option>
+            <option value="Carton Rouge">🟥 Carton Rouge</option>
+        </select>
+
+        <input type="number" id="stat-minute" placeholder="Minute (ex: 45)" required>
+        
+        <button type="submit">Enregistrer l'événement</button>
+    </form>
+        </section>
+        <section class="admin-box">
+    <h3>Journal des Événements (Statistiques)</h3>
+    <table class="ranking-table">
+        <thead>
+            <tr>
+                <th>Match</th>
+                <th>Joueur</th>
+                <th>Action</th>
+                <th>Minute</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="admin-stats-table">
+            </tbody>
+    </table>
+        </section>
+
+        <section class="admin-box">
+            <h3>Liste des Matchs (Direct / Gestion)</h3>
+            <table class="ranking-table">
+                <thead>
+                   <tr>
+                        <th>Rencontre</th>
+                        <th>Score</th>
+                        <th>Actions</th>
+                   </tr>
+                </thead>
+            <tbody id="admin-matches-table">
+            </tbody>
+            </table>
+        </section>
+        <section class="admin-box">
+               <h3>Ajouter un Joueur</h3>
+                <form id="add-player-form">
+                   <input type="text" id="player-name" placeholder="Nom du joueur" required>
+                   <input type="text" id="player-post" placeholder="Poste (ex: Attaquant)">
+                   <input type="number" id="player-number" placeholder="Numéro">
+        
+                <select id="player-team-select" required>
+                    <option value="">-- Choisir son Équipe --</option>
+                </select>
+        
+               <button type="submit">Enregistrer le Joueur</button>
+           </form>
+        </section>
+        <section class="admin-box">
+    <h3>Créer une Compétition</h3>
+    <form id="add-competition-form">
+        <input type="text" id="comp-name" placeholder="Nom (ex: Botola Pro)" required>
+        <input type="text" id="comp-country" placeholder="Pays">
+        <button type="submit">Créer la Compétition</button>
+    </form>
+</section>
+        
+    </main>
+
+    <script src="api.js"></script>
+</body>
+</html>

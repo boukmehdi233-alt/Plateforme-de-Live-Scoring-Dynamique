@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Effectif de l'Équipe</title>
+    <link rel="stylesheet" href="res/style.css"> </head>
+<body>
+    <nav>
+        <a href="index.html">Classement</a>
+        <a href="Match.html">Matchs</a>
+    </nav>
+
+    <header>
+        <h1 id="team-name-display">Chargement de l'équipe...</h1>
+    </header>
+
+    <main>
+        <section class="admin-box">
+            <h3>Liste des Joueurs</h3>
+            <div id="players-list" class="players-grid">
+                </div>
+        </section>
+    </main>
+
+    <script src="api.js"></script>
+    <script>
+        // Code spécifique à cette page
+        document.addEventListener("DOMContentLoaded", loadTeamEffectif);
+    </script>
+    <script src="api.js"></script>
+
+</body>
+</html>

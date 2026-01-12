@@ -1,0 +1,46 @@
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background: #0f172a;
+color: #e5e7eb;
+}
+
+
+.navbar {
+display: flex;
+align-items: center;
+gap: 16px;
+padding: 16px;
+background: #020617;
+}
+
+
+.back {
+color: #22c55e;
+text-decoration: none;
+}
+.container {
+padding: 24px;
+}
+
+
+.team-header {
+background: #020617;
+padding: 20px;
+border-radius: 16px;
+margin-bottom: 24px;
+}
+
+
+.players ul {
+list-style: none;
+padding: 0;
+}
+
+
+.players li {
+background: #020617;
+padding: 12px;
+border-radius: 12px;
+margin-bottom: 10px;
+}
